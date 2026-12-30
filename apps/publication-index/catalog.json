@@ -106,11 +106,11 @@
     {
       "id": "nsr",
       "organization": "국가보안기술연구소",
-      "name": "공식 홈페이지",
+      "name": "국보연 공식 기관 소개 (NST)",
       "relationship": "협력 연구기관(ETRI 부설)",
-      "url": "https://www.nsr.re.kr/",
-      "status": "unavailable",
-      "note": "접속 시 HTTP 503. 발간물 수집 미확인. NST의 기관 소개를 별도 참고.",
+      "url": "https://www.nst.re.kr/eng/contents.do?key=163",
+      "status": "directory",
+      "note": "NST 공식 전용 소개 HTTP 200. 연구성과는 보안상 생략한다고 명시. 기존 nsr.re.kr 재확인 HTTP 503, 독립 발간물 RSS·API 미확인.",
       "checked": "2026-12-30"
     },
     {
@@ -151,6 +151,36 @@
       "url": "https://www.kisa.or.kr/20303/form?lang_type=KO&page=1&postSeq=12006",
       "status": "manual",
       "note": "HTTP 200 공개 상세 페이지, 등록일 확인. NIS 동일 백서의 대체 원문 링크.",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "mofa-lod-api",
+      "organization": "국립외교원 외교안보연구소",
+      "name": "외교부 LOD 발간자료 API",
+      "relationship": "관련 연구자료 공개 API",
+      "url": "https://opendata.mofa.go.kr/lod/detailDataset.do?graph=http%3A%2F%2Fopendata.mofa.go.kr%2Fmofapub",
+      "status": "unavailable",
+      "note": "공식 SPARQL 안내 확인, HTTP/HTTPS 질의 모두 404. 자동 연결 제외. 안내상 연1회 갱신.",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "mou-api",
+      "organization": "통일부",
+      "name": "북한 연구자료 조회 API",
+      "relationship": "공공데이터포털 연구자료 API",
+      "url": "https://www.data.go.kr/data/15131892/openapi.do?recommendDataYn=Y",
+      "status": "directory",
+      "note": "공식 OpenAPI 문서 확인, 인증키 필요. 실제 API 응답 미검증, 키 없이 자동 연결하지 않음.",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-index-api",
+      "organization": "국가안보전략연구원",
+      "name": "학술지 외부 서지 API",
+      "relationship": "외부 학술 색인 후보",
+      "url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=SER000010557",
+      "status": "directory",
+      "note": "KCI에서 ISSN 확인. 해당 ISSN Crossref/OpenAlex 직접 조회 404; 기관 공식 API는 미확인.",
       "checked": "2026-12-30"
     }
   ],

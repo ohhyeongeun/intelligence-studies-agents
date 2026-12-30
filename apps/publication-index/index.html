@@ -19,7 +19,8 @@
 <p class="notice"><strong>비공식 독립 연구 도구</strong> · 공개 목록의 선별된 제목과 날짜, 원문 링크만 제공합니다. 기관의 공식 서비스가 아니며 비공개 정보, 개인 추적, 실시간 상황 정보 또는 문서 본문 수집을 하지 않습니다. 저작권은 원 발간기관에 있습니다.</p>
 <div id="status" role="status">자료를 불러오는 중…</div>
 <div id="workspace" hidden>
-<div class="kpis"><article><small>수록 발간물</small><strong id="total">—</strong><span>선별 서지, 전수 아님</span></article><article><small>공식 출처 목록</small><strong id="sourceCount">—</strong><span>디렉터리·미확인 포함</span></article><article><small>내 읽기목록</small><strong id="savedCount">—</strong><span>현재 브라우저에만 저장</span></article></div>
+<p id="feedStatus" class="notice" role="status">공식 RSS 상태 확인 중…</p>
+<div class="kpis"><article><small>수록 발간물</small><strong id="total">—</strong><span>선별 서지 + RSS, 전수 아님</span></article><article><small>공식 출처 목록</small><strong id="sourceCount">—</strong><span>디렉터리·미확인 포함</span></article><article><small>내 읽기목록</small><strong id="savedCount">—</strong><span>현재 브라우저에만 저장</span></article></div>
 <section><h2>발간물 검색</h2>
 <div class="filters">
 <label class="search">키워드<input id="query" type="search" placeholder="예: AI, 사이버, 경제안보, 백서"></label>
@@ -27,6 +28,7 @@
 <label>주제<select id="topic"><option value="">전체 주제</option></select></label>
 <label>자료 종류<select id="kind"><option value="">전체 종류</option></select></label>
 <label>연도<select id="year"><option value="">전체 연도</option></select></label>
+<label>수록 경로<select id="origin"><option value="">전체</option><option value="rss">공식 RSS</option><option value="manual">선별 서지</option></select></label>
 <label>정렬<select id="sort"><option value="date">날짜 최신순</option><option value="old">날짜 오래된순</option><option value="title">제목순</option></select></label>
 </div>
 <div class="bar"><label class="checkbox"><input id="savedOnly" type="checkbox">읽기목록만 보기</label><button id="reset">검색 초기화</button><button id="csv">현재 결과 CSV</button><button id="bib">현재 결과 인용목록</button></div>
@@ -35,7 +37,7 @@
 <div id="results" class="results"></div>
 </section>
 <section><h2>기관별 공식 자료실 · 수집 범위</h2><p class="muted">공개 자료실과 별도 발간목록 미확인 기관을 구분했습니다. 출처 상태는 수록 당시 확인 상태이며 현재 서버 연결을 보장하지 않습니다.</p><div id="sources" class="sources"></div></section>
-<section><h2>연구에 활용하기</h2><ol><li>주제와 기간을 좁히고 서로 다른 발간기관의 원문을 읽습니다.</li><li>언제 발행·등록되었는지, 보고서의 대상 기간과 정의가 같은지 확인합니다.</li><li>작성자의 주장과 관측 사실을 구분하고 문서 쪽·절과 함께 인용합니다.</li></ol><p class="muted">정기적으로 편집된 스냅샷을 사용합니다. 자료실 원문 구조, 접근 정책 및 저작권 조건이 서로 다르므로 자동 크롤링은 활성화하지 않았습니다. 공개 코드에서 검토된 서지 메타데이터를 갱신할 수 있습니다.</p><a href="https://github.com/ohhyeongeun/intelligence-studies-agents/tree/main/apps/publication-index">오픈소스 · 갱신 절차</a></section>
+<section><h2>연구에 활용하기</h2><ol><li>주제와 기간을 좁히고 서로 다른 발간기관의 원문을 읽습니다.</li><li>언제 발행·등록되었는지, 보고서의 대상 기간과 정의가 같은지 확인합니다.</li><li>작성자의 주장과 관측 사실을 구분하고 문서 쪽·절과 함께 인용합니다.</li></ol><p class="muted">선별 서지는 수동 검토, 별도 공식 RSS는 일일 스냅샷으로 자동 갱신합니다. RSS는 보도자료와 연구보고서를 구분하며 원문 본문은 수집하지 않습니다. 자료실 자동 크롤링은 활성화하지 않았습니다. 공개 코드에서 검토된 서지 메타데이터를 갱신할 수 있습니다.</p><a href="https://github.com/ohhyeongeun/intelligence-studies-agents/tree/main/apps/publication-index">오픈소스 · 갱신 절차</a></section>
 </div>
 <footer>독립 오픈소스 프로젝트 · <a href="https://github.com/ohhyeongeun/intelligence-studies-agents">MIT 코드 라이선스</a> · 서지 원출처 권리 존중</footer>
 </main></body></html>

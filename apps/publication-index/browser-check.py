@@ -1,7 +1,9 @@
 """Optional smoke test. Start python -m http.server 8766 in this directory."""
 import csv
 import io
+import json
 import os
+from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 BASE = os.getenv("PUBLICATION_TEST_URL", "http://127.0.0.1:8766/")
@@ -21,8 +23,14 @@ with sync_playwright() as p:
         page.on("request", lambda r: requests.append(r.url))
         page.goto(BASE)
         page.locator("#workspace").wait_for(state="visible")
-        assert page.locator("#total").inner_text() == "37"
-        assert page.locator("#sourceCount").inner_text() == "15"
+        total = int(page.locator("#total").inner_text())
+        assert total >= 57
+        assert page.locator("#sourceCount").inner_text() == "21"
+        assert page.locator(".record").count() == total
+        assert "공식 RSS 3/3 정상" in page.locator("#feedStatus").inner_text()
+        page.locator("#origin").select_option("rss")
+        assert page.locator(".record").count() == total - 37
+        page.locator("#origin").select_option("manual")
         assert page.locator(".record").count() == 37
         page.locator("#query").fill("2026 국가정보보호")
         assert page.locator(".record").count() == 2
@@ -51,7 +59,7 @@ with sync_playwright() as p:
         assert page.locator("#csv").is_disabled()
         assert page.locator("#bib").is_disabled()
         page.locator("#reset").click()
-        assert page.locator(".record").count() == 37
+        assert page.locator(".record").count() == total
         page.locator("#theme").click()
         assert page.locator("html").get_attribute("data-theme") in ["dark", "light"]
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
@@ -59,4 +67,25 @@ with sync_playwright() as p:
         assert all(r.startswith(BASE) for r in requests), requests
         print(w, "PASS", "requests", len(requests))
         ctx.close()
+    # Browser regression for an unavailable snapshot and explicitly stale last-good copy.
+    ctx=browser.new_context(ignore_https_errors=BASE.startswith("https://"))
+    page=ctx.new_page()
+    page.route("**/feeds.json",lambda route:route.fulfill(status=503,body="unavailable"))
+    page.goto(BASE)
+    page.locator("#workspace").wait_for(state="visible")
+    assert page.locator("#total").inner_text()=="37"
+    assert "선별 목록만" in page.locator("#feedStatus").inner_text()
+    page.unroute("**/feeds.json")
+    stale=json.loads(Path(__file__).with_name("feeds.json").read_text())
+    stale["sources"][0]["status"]="feed_stale"
+    stale["sources"][0]["received"]=None
+    stale["sources"][0]["selected"]=None
+    page.route("**/feeds.json",lambda route:route.fulfill(json=stale))
+    page.reload()
+    page.locator("#workspace").wait_for(state="visible")
+    assert "2/3 정상" in page.locator("#feedStatus").inner_text()
+    assert page.get_by_text("연구보고서 · RSS 이전 자료",exact=True).count()>0
+    assert int(page.locator("#total").inner_text())==37+len(stale["records"])
+    print("missing and stale feed fallback PASS")
+    ctx.close()
     browser.close()

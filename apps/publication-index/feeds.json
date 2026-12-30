@@ -1,0 +1,373 @@
+{
+  "schema": 1,
+  "checked_at": "2026-12-30T09:58:49Z",
+  "sources": [
+    {
+      "id": "kisa-research-rss",
+      "organization": "한국인터넷진흥원",
+      "name": "연구보고서 RSS",
+      "relationship": "관련 기관 공식 RSS (공공 정책·연구)",
+      "url": "https://www.kisa.kr/702",
+      "endpoint": "https://kisa.or.kr/rss/201",
+      "checked": "2026-12-30",
+      "checked_at": "2026-12-30T09:58:49Z",
+      "status": "feed_ok",
+      "last_success_at": "2026-12-30T09:58:49Z",
+      "received": 10,
+      "selected": 10,
+      "note": "공식 RSS 10건 응답, 정책·연구 범위 10건 선택. 기존 항목 포함 최대 60건 보관."
+    },
+    {
+      "id": "kisa-press-rss",
+      "organization": "한국인터넷진흥원",
+      "name": "보도자료 RSS",
+      "relationship": "관련 기관 공식 RSS (공공 정책·연구)",
+      "url": "https://www.kisa.kr/702",
+      "endpoint": "https://kisa.or.kr/rss/402",
+      "checked": "2026-12-30",
+      "checked_at": "2026-12-30T09:58:49Z",
+      "status": "feed_ok",
+      "last_success_at": "2026-12-30T09:58:49Z",
+      "received": 10,
+      "selected": 8,
+      "note": "공식 RSS 10건 응답, 정책·연구 범위 8건 선택. 기존 항목 포함 최대 60건 보관."
+    },
+    {
+      "id": "mou-press-rss",
+      "organization": "통일부",
+      "name": "공개 정책 보도자료 RSS",
+      "relationship": "관련 기관 공식 RSS (공공 정책·연구)",
+      "url": "https://www.unikorea.go.kr/web/unikorea/contents/Information_rss",
+      "endpoint": "https://unikorea.go.kr/web/unikorea/rss/bbs_0000000000000004",
+      "checked": "2026-12-30",
+      "checked_at": "2026-12-30T09:58:49Z",
+      "status": "feed_ok",
+      "last_success_at": "2026-12-30T09:58:49Z",
+      "received": 10,
+      "selected": 2,
+      "note": "공식 RSS 10건 응답, 정책·연구 범위 2건 선택. 기존 항목 포함 최대 60건 보관."
+    }
+  ],
+  "records": [
+    {
+      "id": "rss-ee1da6d6e64afbc1e60186bb",
+      "source": "kisa-press-rss",
+      "organization": "한국인터넷진흥원",
+      "title": "한국인터넷진흥원, 중소기업 개인정보 보호 강화를 위한 업무협약 체결",
+      "date": "2026-12-30",
+      "date_kind": "게시일",
+      "kind": "보도자료",
+      "tags": [
+        "사이버·AI",
+        "정책"
+      ],
+      "url": "https://www.kisa.or.kr/402/form?postSeq=2673",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "rss-fb219454f073e70caf62e4cf",
+      "source": "mou-press-rss",
+      "organization": "통일부",
+      "title": "제9차 남북회담 문서 공개",
+      "date": "2026-12-29",
+      "date_kind": "게시일",
+      "kind": "보도자료",
+      "tags": [
+        "북한·한반도",
+        "정책"
+      ],
+      "url": "https://unikorea.go.kr/web/unikorea/bbs/bbs_0000000000000004/60830",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "rss-b21c89f056b0169c01f4fdb5",
+      "source": "mou-press-rss",
+      "organization": "통일부",
+      "title": "「북한이탈주민법」 시행령 개정",
+      "date": "2026-12-29",
+      "date_kind": "게시일",
+      "kind": "보도자료",
+      "tags": [
+        "북한·한반도",
+        "정책"
+      ],
+      "url": "https://unikorea.go.kr/web/unikorea/bbs/bbs_0000000000000004/60829",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "rss-f2a360db57420702cba90847",
+      "source": "kisa-press-rss",
+      "organization": "한국인터넷진흥원",
+      "title": "한국인터넷진흥원, 사이버 위협 정보 분석·공유 시스템(C-TAS) 활용 우수 사례집 첫 발간",
+      "date": "2026-12-22",
+      "date_kind": "게시일",
+      "kind": "보도자료",
+      "tags": [
+        "사이버·AI",
+        "정책"
+      ],
+      "url": "https://www.kisa.or.kr/402/form?postSeq=2671",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "rss-72d5e478a7649d48cf9fda30",
+      "source": "kisa-press-rss",
+      "organization": "한국인터넷진흥원",
+      "title": "한국인터넷진흥원, ‘인공지능 기반 사이버 보안관제 자동화’ 기술로 국가연구개발 우수성과 100선 선정",
+      "date": "2026-12-18",
+      "date_kind": "게시일",
+      "kind": "보도자료",
+      "tags": [
+        "사이버·AI",
+        "정책"
+      ],
+      "url": "https://www.kisa.or.kr/402/form?postSeq=2670",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "rss-07de39f7e252586aaef1d2cb",
+      "source": "kisa-press-rss",
+      "organization": "한국인터넷진흥원",
+      "title": "한국인터넷진흥원, 8개 산업 현장에 소프트웨어 공급망 보안 이식",
+      "date": "2026-12-18",
+      "date_kind": "게시일",
+      "kind": "보도자료",
+      "tags": [
+        "사이버·AI",
+        "정책"
+      ],
+      "url": "https://www.kisa.or.kr/402/form?postSeq=2669",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "rss-c0d5234b504772c4a1bdbf88",
+      "source": "kisa-press-rss",
+      "organization": "한국인터넷진흥원",
+      "title": "중소기업 사이버 침해사고, 예방부터 피해 보상까지 지원한다",
+      "date": "2026-12-17",
+      "date_kind": "게시일",
+      "kind": "보도자료",
+      "tags": [
+        "사이버·AI",
+        "정책"
+      ],
+      "url": "https://www.kisa.or.kr/402/form?postSeq=2668",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "rss-6dfe9c5e48d5fa8cc7ab1f9f",
+      "source": "kisa-press-rss",
+      "organization": "한국인터넷진흥원",
+      "title": "“사이버보안 특화 인공지능(AI) 모델, 본격적인 경쟁력 확보 나선다”",
+      "date": "2026-12-10",
+      "date_kind": "게시일",
+      "kind": "보도자료",
+      "tags": [
+        "사이버·AI",
+        "정책"
+      ],
+      "url": "https://www.kisa.or.kr/402/form?postSeq=2666",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "rss-0e02f619c2e26214114a71e1",
+      "source": "kisa-press-rss",
+      "organization": "한국인터넷진흥원",
+      "title": "한국인터넷진흥원, ‘착한 해커’ 412명 배출 “인공지능 시대 사이버 방패 키운다”",
+      "date": "2026-12-10",
+      "date_kind": "게시일",
+      "kind": "보도자료",
+      "tags": [
+        "사이버·AI",
+        "정책"
+      ],
+      "url": "https://www.kisa.or.kr/402/form?postSeq=2667",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "rss-9e160c5a539db7085bea88d2",
+      "source": "kisa-press-rss",
+      "organization": "한국인터넷진흥원",
+      "title": "한국인터넷진흥원, 자체 개발 랜섬웨어 복구 도구 3종으로 올해 약 162.7억 원 피해 예방",
+      "date": "2026-12-08",
+      "date_kind": "게시일",
+      "kind": "보도자료",
+      "tags": [
+        "사이버·AI",
+        "정책"
+      ],
+      "url": "https://www.kisa.or.kr/402/form?postSeq=2665",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "rss-82d2f250b02b0a0782608be7",
+      "source": "kisa-research-rss",
+      "organization": "한국인터넷진흥원",
+      "title": "분산ID(DID) 직접 해석방안 연구",
+      "date": "2025-07-14",
+      "date_kind": "게시일",
+      "kind": "연구보고서",
+      "tags": [
+        "사이버·AI",
+        "정책"
+      ],
+      "url": "https://www.kisa.or.kr/201/form?postSeq=12082",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "rss-13439b1238aed1ab3b2d3155",
+      "source": "kisa-research-rss",
+      "organization": "한국인터넷진흥원",
+      "title": "인터넷 플랫폼 신유형 서비스 이용자 보호 방안 도출",
+      "date": "2025-07-14",
+      "date_kind": "게시일",
+      "kind": "연구보고서",
+      "tags": [
+        "사이버·AI",
+        "정책"
+      ],
+      "url": "https://www.kisa.or.kr/201/form?postSeq=12081",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "rss-7456e9d0723a83bf0bad3070",
+      "source": "kisa-research-rss",
+      "organization": "한국인터넷진흥원",
+      "title": "개정법 시행에 따른 개인정보 처리 기준 개발 및 개선방안 연구",
+      "date": "2025-01-24",
+      "date_kind": "게시일",
+      "kind": "연구보고서",
+      "tags": [
+        "사이버·AI",
+        "정책"
+      ],
+      "url": "https://www.kisa.or.kr/201/form?postSeq=12079",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "rss-aa4ebe73f82cc8d0d28cfbf3",
+      "source": "kisa-research-rss",
+      "organization": "한국인터넷진흥원",
+      "title": "Trusted Web 구축을 위한 기술 및 보안연구",
+      "date": "2024-04-11",
+      "date_kind": "게시일",
+      "kind": "연구보고서",
+      "tags": [
+        "사이버·AI",
+        "정책"
+      ],
+      "url": "https://www.kisa.or.kr/201/form?postSeq=12078",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "rss-371992ea7f5b9e9b8130de4d",
+      "source": "kisa-research-rss",
+      "organization": "한국인터넷진흥원",
+      "title": "블록체인 전문인력양성 현황조사 및 양성방안 연구",
+      "date": "2024-03-27",
+      "date_kind": "게시일",
+      "kind": "연구보고서",
+      "tags": [
+        "사이버·AI",
+        "정책"
+      ],
+      "url": "https://www.kisa.or.kr/201/form?postSeq=12077",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "rss-9d477d5cca1860e0bb44fbe9",
+      "source": "kisa-research-rss",
+      "organization": "한국인터넷진흥원",
+      "title": "블록체인 확장성 문제해결을 위한 대안기술 분석",
+      "date": "2024-02-05",
+      "date_kind": "게시일",
+      "kind": "연구보고서",
+      "tags": [
+        "사이버·AI",
+        "정책"
+      ],
+      "url": "https://www.kisa.or.kr/201/form?postSeq=12076",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "rss-1ba74faeee26034653b2738e",
+      "source": "kisa-research-rss",
+      "organization": "한국인터넷진흥원",
+      "title": "블록체인 신뢰 프레임워크(K-BTF) 중장기계획 수립 연구",
+      "date": "2024-02-05",
+      "date_kind": "게시일",
+      "kind": "연구보고서",
+      "tags": [
+        "사이버·AI",
+        "정책"
+      ],
+      "url": "https://www.kisa.or.kr/201/form?postSeq=12075",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "rss-8738ce3e353a9ed0eabc334e",
+      "source": "kisa-research-rss",
+      "organization": "한국인터넷진흥원",
+      "title": "NFT 디지털 콘텐츠유사도 검증 기술 연구",
+      "date": "2024-01-24",
+      "date_kind": "게시일",
+      "kind": "연구보고서",
+      "tags": [
+        "사이버·AI",
+        "정책"
+      ],
+      "url": "https://www.kisa.or.kr/201/form?postSeq=12074",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "rss-64c4dce1ee022d71aa5b7990",
+      "source": "kisa-research-rss",
+      "organization": "한국인터넷진흥원",
+      "title": "블록체인 기술의 실물경제 도입을 위한 정책 제언 연구",
+      "date": "2023-02-27",
+      "date_kind": "게시일",
+      "kind": "연구보고서",
+      "tags": [
+        "사이버·AI",
+        "정책"
+      ],
+      "url": "https://www.kisa.or.kr/201/form?postSeq=12073",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "rss-e5fa19f82c12768b02b4f72f",
+      "source": "kisa-research-rss",
+      "organization": "한국인터넷진흥원",
+      "title": "안전한 NFT 이용을 위한 표준화 연구",
+      "date": "2023-01-31",
+      "date_kind": "게시일",
+      "kind": "연구보고서",
+      "tags": [
+        "사이버·AI",
+        "정책"
+      ],
+      "url": "https://www.kisa.or.kr/201/form?postSeq=12072",
+      "alternates": [],
+      "checked": "2026-12-30"
+    }
+  ]
+}
