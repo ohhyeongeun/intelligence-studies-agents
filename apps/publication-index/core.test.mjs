@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import {readFileSync} from 'node:fs';
+import {validate,validUrl,validDate,filterRecords,topicCounts,exportCsv,bibliography} from './core.mjs';
+const c=JSON.parse(readFileSync(new URL('./catalog.json',import.meta.url)));
+test('catalog has unique validated public references and directory-only sources',()=>{assert.equal(validate(c).records.length,37);assert.equal(c.sources.length,15);assert.equal(c.records.filter(r=>r.title==='2026 국가정보보호백서').length,1);assert.equal(c.records.find(r=>r.id==='nis-white26').alternates[0].source,'kisa');assert.equal(c.records.filter(r=>r.source==='nsr').length,0);});
+test('reject hostile or unapproved URLs',()=>{for(const u of ['javascript:alert(1)','http://www.nis.go.kr/','https://www.nis.go.kr.evil.invalid/','https://a@www.nis.go.kr/','https://www.nis.go.kr:1337/'])assert.equal(validUrl(u),false);assert.ok(validUrl('https://www.nis.go.kr/AF/1_7_7_1.do'));});
+test('real calendar date, no fabricated invalid date',()=>{assert.ok(validDate('2024-02-29'));assert.equal(validDate('2026-02-29'),false);assert.equal(validDate('2026-1-01'),false);});
+test('duplicate record IDs, directory status and invalid dates rejected',()=>{const a=structuredClone(c);a.records.push(a.records[0]);assert.throws(()=>validate(a));const b=structuredClone(c);b.records[0].source='nsr';assert.throws(()=>validate(b));const d=structuredClone(c);d.records[0].date='2026-02-30';assert.throws(()=>validate(d));});
+test('Korean phrase and combined filters',()=>{const result=filterRecords(c.records,{query:'국가정보보호 2026',org:'국가정보원',kind:'백서',year:'2026'});assert.equal(result.length,2);assert.ok(result.every(r=>r.title.includes('2026')));assert.equal(filterRecords(c.records,{query:'검색결과없음_123'}).length,0);});
+test('topic filters and saved-only select exactly matching data',()=>{const rs=filterRecords(c.records,{topic:'사이버·AI',savedOnly:true},new Set(['nis-white26','nis-finance-fraud']));assert.deepEqual(rs.map(r=>r.id),['nis-white26']);});
+test('date order unknown last and stable',()=>{const x=[...c.records,{...c.records[0],id:'unknown',date:null,date_kind:'미확인'}];for(const sort of ['date','old'])assert.equal(filterRecords(x,{sort}).at(-1).id,'unknown');assert.equal(filterRecords(c.records,{sort:'date'})[0].id,'inss-41038114');});
+test('topic counts do not double-count duplicate tags',()=>assert.deepEqual(topicCounts([{tags:['A','A','B']},{tags:['A']}]),[['A',2],['B',1]]));
+test('CSV UTF8 BOM, formula neutralization, provenance',()=>{const raw=exportCsv([{...c.records[0],title:'=SUM(1,2)'}]);assert.equal(raw.charCodeAt(0),0xfeff);assert.match(raw,/"'=SUM\(1,2\)"/);assert.ok(raw.includes('alternate_urls'));assert.ok(raw.includes('www.kisa.or.kr'));});
+test('bibliography retains source and dates, never claims content read',()=>{const t=bibliography([c.records[0]]);assert.match(t,/원문 확인 필요/);assert.match(t,/등록일 2026-06-08/);assert.ok(t.includes(c.records[0].url));});

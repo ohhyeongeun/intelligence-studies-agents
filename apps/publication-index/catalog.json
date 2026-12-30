@@ -1,0 +1,749 @@
+{
+  "schema": 1,
+  "checked": "2026-12-30",
+  "scope": "선별된 공개 서지 메타데이터. 전수 목록·실시간 수집·내용 검증 아님.",
+  "sources": [
+    {
+      "id": "nis-north",
+      "organization": "국가정보원",
+      "name": "북한",
+      "relationship": "본원 공개 발간자료",
+      "url": "https://www.nis.go.kr/CM/1_2_1/list.do?category=nlaw",
+      "status": "manual",
+      "note": "공개 목록 확인·선별 등록. robots.txt 일반 크롤러 금지: 자동 수집하지 않음.",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nis-counter",
+      "organization": "국가정보원",
+      "name": "방첩·산업보안",
+      "relationship": "본원 공개 발간자료",
+      "url": "https://www.nis.go.kr/CM/1_2_1/list.do?category=spy",
+      "status": "manual",
+      "note": "공개 목록 확인·선별 등록. robots.txt 일반 크롤러 금지: 자동 수집하지 않음.",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nis-terror",
+      "organization": "국가정보원",
+      "name": "대테러",
+      "relationship": "본원 공개 발간자료",
+      "url": "https://www.nis.go.kr/CM/1_2_1/list.do?category=terror",
+      "status": "manual",
+      "note": "공개 목록 확인·선별 등록. robots.txt 일반 크롤러 금지: 자동 수집하지 않음.",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nis-crime",
+      "organization": "국가정보원",
+      "name": "국제범죄 예방",
+      "relationship": "본원 공개 발간자료",
+      "url": "https://www.nis.go.kr/CM/1_2_1/list.do?category=crime",
+      "status": "manual",
+      "note": "공개 목록 확인·선별 등록. robots.txt 일반 크롤러 금지: 자동 수집하지 않음.",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nis-cyber",
+      "organization": "국가정보원",
+      "name": "사이버·AI안보",
+      "relationship": "본원 공개 발간자료",
+      "url": "https://www.nis.go.kr/AF/1_7_7_1.do",
+      "status": "manual",
+      "note": "공개 목록 확인·선별 등록. robots.txt 일반 크롤러 금지: 자동 수집하지 않음.",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-js",
+      "organization": "국가안보전략연구원",
+      "name": "전략보고",
+      "relationship": "연구기관 공개 출판",
+      "url": "https://www.inss.re.kr/publication/bbs/js_list.do",
+      "status": "manual",
+      "note": "첫 페이지 제목·발행일·게시물 ID 확인, 대표 상세 링크 검증. 자동 수집하지 않음.",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-ib",
+      "organization": "국가안보전략연구원",
+      "name": "이슈브리프",
+      "relationship": "연구기관 공개 출판",
+      "url": "https://www.inss.re.kr/publication/bbs/ib_list.do?bbsId=ib",
+      "status": "manual",
+      "note": "첫 페이지 제목·발행일·게시물 ID 확인, 대표 상세 링크 검증. 자동 수집하지 않음.",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-outlook",
+      "organization": "국가안보전략연구원",
+      "name": "정세전망",
+      "relationship": "연구기관 공개 출판",
+      "url": "https://www.inss.re.kr/publication/bbs/yc_view.do?bbsId=yc&nttId=41038095&page=1&searchCnd=100&searchWrd=",
+      "status": "manual",
+      "note": "공개 상세페이지 제목·발행일 확인.",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-journal",
+      "organization": "국가안보전략연구원",
+      "name": "국가안보와 전략",
+      "relationship": "연구기관 공개 출판",
+      "url": "https://www.inss.re.kr/publication/bbs/in_view.do?nttId=41038047",
+      "status": "manual",
+      "note": "공개 상세페이지 제목·발행일 확인.",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "ncsc",
+      "organization": "국가사이버안보센터",
+      "name": "공개 발간자료 안내",
+      "relationship": "본원 센터·공개 안내",
+      "url": "https://www.ncsc.go.kr/ko/main/main.html",
+      "status": "directory",
+      "note": "공식 홈페이지 HTTP 200. 개별 발간자료 목록 자동 추출 미검증. 연례보고서는 NIS 공개 목록에서 확인.",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nsr",
+      "organization": "국가보안기술연구소",
+      "name": "공식 홈페이지",
+      "relationship": "협력 연구기관(ETRI 부설)",
+      "url": "https://www.nsr.re.kr/",
+      "status": "unavailable",
+      "note": "접속 시 HTTP 503. 발간물 수집 미확인. NST의 기관 소개를 별도 참고.",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nst",
+      "organization": "국가과학기술연구회",
+      "name": "소관기관 소개",
+      "relationship": "연구기관 관계 확인",
+      "url": "https://www.nst.re.kr/www/contents.do?key=20",
+      "status": "directory",
+      "note": "공식 기관 목록. 발간물 목록으로 계산하지 않음.",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "ncic",
+      "organization": "방첩정보공유센터",
+      "name": "센터 소개",
+      "relationship": "본원 센터·공개 안내",
+      "url": "https://www.nis.go.kr/ID/1_7_5.do",
+      "status": "directory",
+      "note": "공식 센터 소개. 독립 발간자료 목록 미확인.",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "tiic",
+      "organization": "테러정보통합센터",
+      "name": "센터 소개",
+      "relationship": "본원 센터·공개 안내",
+      "url": "https://www.nis.go.kr/ID/1_7_4.do",
+      "status": "directory",
+      "note": "공식 센터 소개. 독립 발간자료 목록 미확인.",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "kisa",
+      "organization": "한국인터넷진흥원",
+      "name": "2026 국가정보보호백서",
+      "relationship": "공동 공개자료 게시기관",
+      "url": "https://www.kisa.or.kr/20303/form?lang_type=KO&page=1&postSeq=12006",
+      "status": "manual",
+      "note": "HTTP 200 공개 상세 페이지, 등록일 확인. NIS 동일 백서의 대체 원문 링크.",
+      "checked": "2026-12-30"
+    }
+  ],
+  "records": [
+    {
+      "id": "nis-white26",
+      "source": "nis-cyber",
+      "organization": "국가정보원",
+      "title": "2026 국가정보보호백서",
+      "date": "2026-06-08",
+      "date_kind": "등록일",
+      "kind": "백서",
+      "tags": [
+        "사이버·AI",
+        "거버넌스"
+      ],
+      "url": "https://www.nis.go.kr/AF/1_7_7_1.do",
+      "alternates": [
+        {
+          "source": "kisa",
+          "url": "https://www.kisa.or.kr/20303/form?lang_type=KO&page=1&postSeq=12006"
+        }
+      ],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nis-white26-en",
+      "source": "nis-cyber",
+      "organization": "국가정보원",
+      "title": "2026 국가정보보호백서 영문본",
+      "date": "2026-09-01",
+      "date_kind": "등록일",
+      "kind": "백서",
+      "tags": [
+        "사이버·AI",
+        "거버넌스"
+      ],
+      "url": "https://www.nis.go.kr/AF/1_7_7_1.do",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "ncsc-annual25",
+      "source": "nis-cyber",
+      "organization": "국가사이버안보센터",
+      "title": "2025 국가사이버안보센터 연례보고서",
+      "date": "2026-04-20",
+      "date_kind": "등록일",
+      "kind": "연례보고서",
+      "tags": [
+        "사이버·AI",
+        "거버넌스"
+      ],
+      "url": "https://www.nis.go.kr/AF/1_7_7_1.do",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "ncsc-annual25-en",
+      "source": "nis-cyber",
+      "organization": "국가사이버안보센터",
+      "title": "2025 국가사이버안보센터 연례보고서 영문본",
+      "date": "2026-05-01",
+      "date_kind": "등록일",
+      "kind": "연례보고서",
+      "tags": [
+        "사이버·AI",
+        "거버넌스"
+      ],
+      "url": "https://www.nis.go.kr/AF/1_7_7_1.do",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nis-white25",
+      "source": "nis-cyber",
+      "organization": "국가정보원",
+      "title": "2025 국가정보보호백서",
+      "date": "2025-06-16",
+      "date_kind": "등록일",
+      "kind": "백서",
+      "tags": [
+        "사이버·AI",
+        "거버넌스"
+      ],
+      "url": "https://www.nis.go.kr/AF/1_7_7_1.do",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nis-white25-en",
+      "source": "nis-cyber",
+      "organization": "국가정보원",
+      "title": "2025 국가정보보호백서 영문본",
+      "date": "2025-08-18",
+      "date_kind": "등록일",
+      "kind": "백서",
+      "tags": [
+        "사이버·AI",
+        "거버넌스"
+      ],
+      "url": "https://www.nis.go.kr/AF/1_7_7_1.do",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nis-ai-guide",
+      "source": "nis-cyber",
+      "organization": "국가정보원",
+      "title": "국가 ·공공기관 AI보안 가이드북",
+      "date": "2025-12-10",
+      "date_kind": "등록일",
+      "kind": "가이드",
+      "tags": [
+        "사이버·AI",
+        "거버넌스"
+      ],
+      "url": "https://www.nis.go.kr/AF/1_7_7_1.do",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nis-ai-risk",
+      "source": "nis-cyber",
+      "organization": "국가정보원",
+      "title": "인공지능 위험 사례집",
+      "date": "2026-03-01",
+      "date_kind": "등록일",
+      "kind": "사례집",
+      "tags": [
+        "사이버·AI",
+        "거버넌스"
+      ],
+      "url": "https://www.nis.go.kr/AF/1_7_7_1.do",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nis-sme-staff",
+      "source": "nis-counter",
+      "organization": "국가정보원",
+      "title": "중소기업 기술 유출 방지 IT 보안 가이드라인(임직원편)",
+      "date": "2024-01-26",
+      "date_kind": "발간일",
+      "kind": "가이드",
+      "tags": [
+        "산업·경제안보",
+        "사이버·AI"
+      ],
+      "url": "https://www.nis.go.kr/CM/1_2_1/list.do?category=spy",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nis-sme-admin",
+      "source": "nis-counter",
+      "organization": "국가정보원",
+      "title": "중소기업 기술 유출 방지 IT 보안 가이드라인(실무자편)",
+      "date": "2024-01-26",
+      "date_kind": "발간일",
+      "kind": "가이드",
+      "tags": [
+        "산업·경제안보",
+        "사이버·AI"
+      ],
+      "url": "https://www.nis.go.kr/CM/1_2_1/list.do?category=spy",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nis-law-north1",
+      "source": "nis-north",
+      "organization": "국가정보원",
+      "title": "북한법령집(상)",
+      "date": "2024-09-13",
+      "date_kind": "발간일",
+      "kind": "법령집",
+      "tags": [
+        "북한·한반도",
+        "법령·제도"
+      ],
+      "url": "https://www.nis.go.kr/CM/1_2_1/list.do?category=nlaw",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nis-law-north2",
+      "source": "nis-north",
+      "organization": "국가정보원",
+      "title": "북한법령집(하)",
+      "date": "2024-09-13",
+      "date_kind": "발간일",
+      "kind": "법령집",
+      "tags": [
+        "북한·한반도",
+        "법령·제도"
+      ],
+      "url": "https://www.nis.go.kr/CM/1_2_1/list.do?category=nlaw",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nis-terror25",
+      "source": "nis-terror",
+      "organization": "국가정보원",
+      "title": "2025년 테러정세와 2026년 전망",
+      "date": "2026-04-24",
+      "date_kind": "발간일",
+      "kind": "정세전망",
+      "tags": [
+        "공공안전",
+        "정책"
+      ],
+      "url": "https://www.nis.go.kr/CM/1_2_1/list.do?category=terror",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nis-terror24",
+      "source": "nis-terror",
+      "organization": "국가정보원",
+      "title": "2024년 테러정세와 2025년 전망",
+      "date": "2025-03-26",
+      "date_kind": "발간일",
+      "kind": "정세전망",
+      "tags": [
+        "공공안전",
+        "정책"
+      ],
+      "url": "https://www.nis.go.kr/CM/1_2_1/list.do?category=terror",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nis-crime-prevent",
+      "source": "nis-crime",
+      "organization": "국가정보원",
+      "title": "국내체류 외국인을 위한 범죄예방 안내문",
+      "date": "2026-12-17",
+      "date_kind": "발간일",
+      "kind": "안내문",
+      "tags": [
+        "공공안전"
+      ],
+      "url": "https://www.nis.go.kr/CM/1_2_1/list.do?category=crime",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nis-finance-fraud",
+      "source": "nis-crime",
+      "organization": "국가정보원",
+      "title": "국제금융사기 피해 예방은 이렇게",
+      "date": "2006-11-01",
+      "date_kind": "발간일",
+      "kind": "가이드",
+      "tags": [
+        "공공안전",
+        "산업·경제안보"
+      ],
+      "url": "https://www.nis.go.kr/CM/1_2_1/list.do?category=crime",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nis-currency-fraud",
+      "source": "nis-crime",
+      "organization": "국가정보원",
+      "title": "외화위폐 피해예방을 위한 5대 주의사항",
+      "date": "2023-08-29",
+      "date_kind": "발간일",
+      "kind": "안내문",
+      "tags": [
+        "공공안전",
+        "산업·경제안보"
+      ],
+      "url": "https://www.nis.go.kr/CM/1_2_1/list.do?category=crime",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "nis-hate-prevent",
+      "source": "nis-crime",
+      "organization": "국가정보원",
+      "title": "증오범죄 피해예방 요령",
+      "date": "2021-05-20",
+      "date_kind": "발간일",
+      "kind": "가이드",
+      "tags": [
+        "공공안전"
+      ],
+      "url": "https://www.nis.go.kr/CM/1_2_1/list.do?category=crime",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-41038114",
+      "source": "inss-js",
+      "organization": "국가안보전략연구원",
+      "title": "[439호] 역사적 기억과 안보 딜레마의 국제정치: 지속 가능한 한일 협력을 위한 정책 과제",
+      "date": "2026-12-29",
+      "date_kind": "발행일",
+      "kind": "전략보고",
+      "tags": [
+        "외교·국제정세",
+        "정책"
+      ],
+      "url": "https://www.inss.re.kr/publication/bbs/js_view.do?bbsId=js&nttId=41038114&page=1&searchCnd=100&searchWrd=",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-41038112",
+      "source": "inss-js",
+      "organization": "국가안보전략연구원",
+      "title": "[438호] 중동 전쟁이 아프리카 안보 환경에 미친 영향과 시사점: 동아프리카, 북아프리카 및 사헬, 산유국 사례를 중심으로",
+      "date": "2026-12-22",
+      "date_kind": "발행일",
+      "kind": "전략보고",
+      "tags": [
+        "외교·국제정세",
+        "정책"
+      ],
+      "url": "https://www.inss.re.kr/publication/bbs/js_view.do?bbsId=js&nttId=41038112&page=1&searchCnd=100&searchWrd=",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-41038109",
+      "source": "inss-js",
+      "organization": "국가안보전략연구원",
+      "title": "[436호] 북ㆍ중ㆍ러 각 양자관계의 전략적 협력 동인과 지속가능성",
+      "date": "2026-12-17",
+      "date_kind": "발행일",
+      "kind": "전략보고",
+      "tags": [
+        "외교·국제정세"
+      ],
+      "url": "https://www.inss.re.kr/publication/bbs/js_view.do?bbsId=js&nttId=41038109&page=1&searchCnd=100&searchWrd=",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-41038108",
+      "source": "inss-js",
+      "organization": "국가안보전략연구원",
+      "title": "[435호] CAFTA 3.0 시대 중국의 대아세안 경제협력 변화와 정책적 시사점",
+      "date": "2026-12-16",
+      "date_kind": "발행일",
+      "kind": "전략보고",
+      "tags": [
+        "산업·경제안보",
+        "외교·국제정세"
+      ],
+      "url": "https://www.inss.re.kr/publication/bbs/js_view.do?bbsId=js&nttId=41038108&page=1&searchCnd=100&searchWrd=",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-41038107",
+      "source": "inss-js",
+      "organization": "국가안보전략연구원",
+      "title": "[434호] 제1차 한-중앙아시아 정상회의의 전략적 의미와 향후 과제",
+      "date": "2026-12-16",
+      "date_kind": "발행일",
+      "kind": "전략보고",
+      "tags": [
+        "외교·국제정세"
+      ],
+      "url": "https://www.inss.re.kr/publication/bbs/js_view.do?bbsId=js&nttId=41038107&page=1&searchCnd=100&searchWrd=",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-41038106",
+      "source": "inss-js",
+      "organization": "국가안보전략연구원",
+      "title": "[433호] AI 의존 시대의 새로운 국가안보 위험: ‘셧다운의 역설’과 국가 AI 연속성",
+      "date": "2026-12-16",
+      "date_kind": "발행일",
+      "kind": "전략보고",
+      "tags": [
+        "사이버·AI",
+        "거버넌스"
+      ],
+      "url": "https://www.inss.re.kr/publication/bbs/js_view.do?bbsId=js&nttId=41038106&page=1&searchCnd=100&searchWrd=",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-41038105",
+      "source": "inss-js",
+      "organization": "국가안보전략연구원",
+      "title": "[432호] 당 총서기제와 당 주석제 비교: 시진핑 시대 지도체제 변화 가능성 탐색",
+      "date": "2026-12-15",
+      "date_kind": "발행일",
+      "kind": "전략보고",
+      "tags": [
+        "외교·국제정세",
+        "법령·제도"
+      ],
+      "url": "https://www.inss.re.kr/publication/bbs/js_view.do?bbsId=js&nttId=41038105&page=1&searchCnd=100&searchWrd=",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-41038104",
+      "source": "inss-js",
+      "organization": "국가안보전략연구원",
+      "title": "[431호] 북한《지방발전 20×10 정책》추진 3년 평가와 시사점",
+      "date": "2026-12-14",
+      "date_kind": "발행일",
+      "kind": "전략보고",
+      "tags": [
+        "북한·한반도",
+        "산업·경제안보"
+      ],
+      "url": "https://www.inss.re.kr/publication/bbs/js_view.do?bbsId=js&nttId=41038104&page=1&searchCnd=100&searchWrd=",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-41038103",
+      "source": "inss-js",
+      "organization": "국가안보전략연구원",
+      "title": "[430호] 피지컬 AI의 보안 위협과 국가적 대응 방향",
+      "date": "2026-12-14",
+      "date_kind": "발행일",
+      "kind": "전략보고",
+      "tags": [
+        "사이버·AI"
+      ],
+      "url": "https://www.inss.re.kr/publication/bbs/js_view.do?bbsId=js&nttId=41038103&page=1&searchCnd=100&searchWrd=",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-41038113",
+      "source": "inss-ib",
+      "organization": "국가안보전략연구원",
+      "title": "[927호] 제9기 3차 노동당 전원회의 평가",
+      "date": "2026-12-23",
+      "date_kind": "발행일",
+      "kind": "이슈브리프",
+      "tags": [
+        "북한·한반도"
+      ],
+      "url": "https://www.inss.re.kr/publication/bbs/ib_view.do?bbsId=ib&nttId=41038113&page=1&searchCnd=100&searchWrd=",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-41038111",
+      "source": "inss-ib",
+      "organization": "국가안보전략연구원",
+      "title": "[926호] 캐나다의 외교안보전략 개편과 시사점:「북극성(North Star)」의 전략적 자율성 추구를 중심으로",
+      "date": "2026-12-21",
+      "date_kind": "발행일",
+      "kind": "이슈브리프",
+      "tags": [
+        "외교·국제정세"
+      ],
+      "url": "https://www.inss.re.kr/publication/bbs/ib_view.do?bbsId=ib&nttId=41038111&page=1&searchCnd=100&searchWrd=",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-41038094",
+      "source": "inss-ib",
+      "organization": "국가안보전략연구원",
+      "title": "[925호] 김정은 방중과 북중관계의 전략적 공고화: 북핵 문제의 새로운 환경과 한국의 대응",
+      "date": "2026-12-07",
+      "date_kind": "발행일",
+      "kind": "이슈브리프",
+      "tags": [
+        "북한·한반도",
+        "외교·국제정세"
+      ],
+      "url": "https://www.inss.re.kr/publication/bbs/ib_view.do?bbsId=ib&nttId=41038094&page=1&searchCnd=100&searchWrd=",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-41038092",
+      "source": "inss-ib",
+      "organization": "국가안보전략연구원",
+      "title": "[924호] 김정은 위원장 국빈 방중: 회담 내용과 북중 양국의 셈법",
+      "date": "2026-12-04",
+      "date_kind": "발행일",
+      "kind": "이슈브리프",
+      "tags": [
+        "북한·한반도",
+        "외교·국제정세"
+      ],
+      "url": "https://www.inss.re.kr/publication/bbs/ib_view.do?bbsId=ib&nttId=41038092&page=1&searchCnd=100&searchWrd=",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-41038089",
+      "source": "inss-ib",
+      "organization": "국가안보전략연구원",
+      "title": "[922호] 국제 마약시장의 동향 변화와 대응 방안",
+      "date": "2026-12-01",
+      "date_kind": "발행일",
+      "kind": "이슈브리프",
+      "tags": [
+        "공공안전",
+        "정책"
+      ],
+      "url": "https://www.inss.re.kr/publication/bbs/ib_view.do?bbsId=ib&nttId=41038089&page=1&searchCnd=100&searchWrd=",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-41038085",
+      "source": "inss-ib",
+      "organization": "국가안보전략연구원",
+      "title": "[920호] 미·중 AI 거버넌스 주도권 경쟁의 배경과 시사점",
+      "date": "2026-11-30",
+      "date_kind": "발행일",
+      "kind": "이슈브리프",
+      "tags": [
+        "사이버·AI",
+        "거버넌스"
+      ],
+      "url": "https://www.inss.re.kr/publication/bbs/ib_view.do?bbsId=ib&nttId=41038085&page=1&searchCnd=100&searchWrd=",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-41038084",
+      "source": "inss-ib",
+      "organization": "국가안보전략연구원",
+      "title": "[919호] 북한식 생성형AI '지혜의 샘' 평가와 시사점",
+      "date": "2026-11-26",
+      "date_kind": "발행일",
+      "kind": "이슈브리프",
+      "tags": [
+        "사이버·AI",
+        "북한·한반도"
+      ],
+      "url": "https://www.inss.re.kr/publication/bbs/ib_view.do?bbsId=ib&nttId=41038084&page=1&searchCnd=100&searchWrd=",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-41038081",
+      "source": "inss-ib",
+      "organization": "국가안보전략연구원",
+      "title": "[918호] 선전 APEC 계기 미·중·러 정상회담 이후 북미·남북 관계 전망",
+      "date": "2026-11-23",
+      "date_kind": "발행일",
+      "kind": "이슈브리프",
+      "tags": [
+        "외교·국제정세",
+        "북한·한반도"
+      ],
+      "url": "https://www.inss.re.kr/publication/bbs/ib_view.do?bbsId=ib&nttId=41038081&page=1&searchCnd=100&searchWrd=",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-outlook26",
+      "source": "inss-outlook",
+      "organization": "국가안보전략연구원",
+      "title": "2026년 정세 평가 및 2027년 전망",
+      "date": "2026-12-11",
+      "date_kind": "발행일",
+      "kind": "정세전망",
+      "tags": [
+        "외교·국제정세",
+        "정책"
+      ],
+      "url": "https://www.inss.re.kr/publication/bbs/yc_view.do?bbsId=yc&nttId=41038095&page=1&searchCnd=100&searchWrd=",
+      "alternates": [],
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "inss-journal26",
+      "source": "inss-journal",
+      "organization": "국가안보전략연구원",
+      "title": "국가안보와 전략 2026 가을 제26권 3호",
+      "date": "2026-09-30",
+      "date_kind": "발행일",
+      "kind": "학술지",
+      "tags": [
+        "정책",
+        "외교·국제정세"
+      ],
+      "url": "https://www.inss.re.kr/publication/bbs/in_view.do?nttId=41038047",
+      "alternates": [],
+      "checked": "2026-12-30"
+    }
+  ]
+}
