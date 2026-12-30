@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {readFileSync} from 'node:fs';
-import {validate,validUrl,validDate,filterRecords,topicCounts,exportCsv,bibliography} from './core.mjs';
+import {validate,combineCatalog,validUrl,validDate,filterRecords,topicCounts,exportCsv,bibliography} from './core.mjs';
 const c=JSON.parse(readFileSync(new URL('./catalog.json',import.meta.url)));
-test('catalog has unique validated public references and directory-only sources',()=>{assert.equal(validate(c).records.length,37);assert.equal(c.sources.length,15);assert.equal(c.records.filter(r=>r.title==='2026 국가정보보호백서').length,1);assert.equal(c.records.find(r=>r.id==='nis-white26').alternates[0].source,'kisa');assert.equal(c.records.filter(r=>r.source==='nsr').length,0);});
+test('catalog has unique validated public references and directory-only sources',()=>{assert.equal(validate(c).records.length,37);assert.equal(c.sources.length,18);assert.equal(c.records.filter(r=>r.title==='2026 국가정보보호백서').length,1);assert.equal(c.records.find(r=>r.id==='nis-white26').alternates[0].source,'kisa');assert.equal(c.records.filter(r=>r.source==='nsr').length,0);});
 test('reject hostile or unapproved URLs',()=>{for(const u of ['javascript:alert(1)','http://www.nis.go.kr/','https://www.nis.go.kr.evil.invalid/','https://a@www.nis.go.kr/','https://www.nis.go.kr:1337/'])assert.equal(validUrl(u),false);assert.ok(validUrl('https://www.nis.go.kr/AF/1_7_7_1.do'));});
 test('real calendar date, no fabricated invalid date',()=>{assert.ok(validDate('2024-02-29'));assert.equal(validDate('2026-02-29'),false);assert.equal(validDate('2026-1-01'),false);});
 test('duplicate record IDs, directory status and invalid dates rejected',()=>{const a=structuredClone(c);a.records.push(a.records[0]);assert.throws(()=>validate(a));const b=structuredClone(c);b.records[0].source='nsr';assert.throws(()=>validate(b));const d=structuredClone(c);d.records[0].date='2026-02-30';assert.throws(()=>validate(d));});
@@ -13,3 +13,7 @@ test('date order unknown last and stable',()=>{const x=[...c.records,{...c.recor
 test('topic counts do not double-count duplicate tags',()=>assert.deepEqual(topicCounts([{tags:['A','A','B']},{tags:['A']}]),[['A',2],['B',1]]));
 test('CSV UTF8 BOM, formula neutralization, provenance',()=>{const raw=exportCsv([{...c.records[0],title:'=SUM(1,2)'}]);assert.equal(raw.charCodeAt(0),0xfeff);assert.match(raw,/"'=SUM\(1,2\)"/);assert.ok(raw.includes('alternate_urls'));assert.ok(raw.includes('www.kisa.or.kr'));});
 test('bibliography retains source and dates, never claims content read',()=>{const t=bibliography([c.records[0]]);assert.match(t,/원문 확인 필요/);assert.match(t,/등록일 2026-06-08/);assert.ok(t.includes(c.records[0].url));});
+
+const feeds=JSON.parse(readFileSync(new URL('./feeds.json',import.meta.url)));
+test('real RSS snapshot combines separately from 37 curated references',()=>{const m=combineCatalog(c,feeds);assert.equal(m.records.length,37+feeds.records.length);assert.equal(m.sources.length,21);assert.equal(filterRecords(m.records,{origin:'rss'}).length,feeds.records.length);assert.equal(filterRecords(m.records,{origin:'manual'}).length,37);});
+test('strict RSS origins, status and item URLs',()=>{const a=structuredClone(feeds);a.records[0].url='https://www.nis.go.kr/AF/1_7.do';assert.throws(()=>combineCatalog(c,a));const b=structuredClone(feeds);b.sources[0].endpoint='https://www.nis.go.kr/AF/1_7.do';assert.throws(()=>combineCatalog(c,b));const d=structuredClone(feeds);d.sources[0].last_success_at=null;assert.throws(()=>combineCatalog(c,d));});
