@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T00:14:45Z",
+  "checked_at": "2027-01-01T00:03:34Z",
   "sources": [
     {
       "id": "kisa-research-rss",
@@ -9,10 +9,10 @@
       "relationship": "관련 기관 공식 RSS (공공 정책·연구)",
       "url": "https://www.kisa.kr/702",
       "endpoint": "https://kisa.or.kr/rss/201",
-      "checked": "2026-12-31",
-      "checked_at": "2026-12-31T00:14:45Z",
+      "checked": "2027-01-01",
+      "checked_at": "2027-01-01T00:03:34Z",
       "status": "feed_ok",
-      "last_success_at": "2026-12-31T00:14:45Z",
+      "last_success_at": "2027-01-01T00:03:34Z",
       "received": 10,
       "selected": 10,
       "note": "공식 RSS 10건 응답, 정책·연구 범위 10건 선택. 기존 항목 포함 최대 60건 보관."
@@ -24,10 +24,10 @@
       "relationship": "관련 기관 공식 RSS (공공 정책·연구)",
       "url": "https://www.kisa.kr/702",
       "endpoint": "https://kisa.or.kr/rss/402",
-      "checked": "2026-12-31",
-      "checked_at": "2026-12-31T00:14:45Z",
+      "checked": "2027-01-01",
+      "checked_at": "2027-01-01T00:03:34Z",
       "status": "feed_ok",
-      "last_success_at": "2026-12-31T00:14:45Z",
+      "last_success_at": "2027-01-01T00:03:34Z",
       "received": 10,
       "selected": 8,
       "note": "공식 RSS 10건 응답, 정책·연구 범위 8건 선택. 기존 항목 포함 최대 60건 보관."
@@ -39,10 +39,10 @@
       "relationship": "관련 기관 공식 RSS (공공 정책·연구)",
       "url": "https://www.unikorea.go.kr/web/unikorea/contents/Information_rss",
       "endpoint": "https://unikorea.go.kr/web/unikorea/rss/bbs_0000000000000004",
-      "checked": "2026-12-31",
-      "checked_at": "2026-12-31T00:14:45Z",
+      "checked": "2027-01-01",
+      "checked_at": "2027-01-01T00:03:34Z",
       "status": "feed_ok",
-      "last_success_at": "2026-12-31T00:14:45Z",
+      "last_success_at": "2027-01-01T00:03:34Z",
       "received": 10,
       "selected": 2,
       "note": "공식 RSS 10건 응답, 정책·연구 범위 2건 선택. 기존 항목 포함 최대 60건 보관."
@@ -63,7 +63,7 @@
       ],
       "url": "https://www.kisa.or.kr/402/form?postSeq=2673",
       "alternates": [],
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "rss-fb219454f073e70caf62e4cf",
@@ -79,7 +79,7 @@
       ],
       "url": "https://unikorea.go.kr/web/unikorea/bbs/bbs_0000000000000004/60830",
       "alternates": [],
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "rss-b21c89f056b0169c01f4fdb5",
@@ -95,7 +95,7 @@
       ],
       "url": "https://unikorea.go.kr/web/unikorea/bbs/bbs_0000000000000004/60829",
       "alternates": [],
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "rss-f2a360db57420702cba90847",
@@ -111,7 +111,7 @@
       ],
       "url": "https://www.kisa.or.kr/402/form?postSeq=2671",
       "alternates": [],
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "rss-72d5e478a7649d48cf9fda30",
@@ -127,7 +127,7 @@
       ],
       "url": "https://www.kisa.or.kr/402/form?postSeq=2670",
       "alternates": [],
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "rss-07de39f7e252586aaef1d2cb",
@@ -143,7 +143,7 @@
       ],
       "url": "https://www.kisa.or.kr/402/form?postSeq=2669",
       "alternates": [],
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "rss-c0d5234b504772c4a1bdbf88",
@@ -159,7 +159,7 @@
       ],
       "url": "https://www.kisa.or.kr/402/form?postSeq=2668",
       "alternates": [],
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "rss-6dfe9c5e48d5fa8cc7ab1f9f",
@@ -175,7 +175,7 @@
       ],
       "url": "https://www.kisa.or.kr/402/form?postSeq=2666",
       "alternates": [],
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "rss-0e02f619c2e26214114a71e1",
@@ -191,7 +191,7 @@
       ],
       "url": "https://www.kisa.or.kr/402/form?postSeq=2667",
       "alternates": [],
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "rss-9e160c5a539db7085bea88d2",
@@ -207,7 +207,7 @@
       ],
       "url": "https://www.kisa.or.kr/402/form?postSeq=2665",
       "alternates": [],
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "rss-82d2f250b02b0a0782608be7",
@@ -223,7 +223,7 @@
       ],
       "url": "https://www.kisa.or.kr/201/form?postSeq=12082",
       "alternates": [],
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "rss-13439b1238aed1ab3b2d3155",
@@ -239,7 +239,7 @@
       ],
       "url": "https://www.kisa.or.kr/201/form?postSeq=12081",
       "alternates": [],
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "rss-7456e9d0723a83bf0bad3070",
@@ -255,7 +255,7 @@
       ],
       "url": "https://www.kisa.or.kr/201/form?postSeq=12079",
       "alternates": [],
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "rss-aa4ebe73f82cc8d0d28cfbf3",
@@ -271,7 +271,7 @@
       ],
       "url": "https://www.kisa.or.kr/201/form?postSeq=12078",
       "alternates": [],
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "rss-371992ea7f5b9e9b8130de4d",
@@ -287,7 +287,7 @@
       ],
       "url": "https://www.kisa.or.kr/201/form?postSeq=12077",
       "alternates": [],
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "rss-9d477d5cca1860e0bb44fbe9",
@@ -303,7 +303,7 @@
       ],
       "url": "https://www.kisa.or.kr/201/form?postSeq=12076",
       "alternates": [],
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "rss-1ba74faeee26034653b2738e",
@@ -319,7 +319,7 @@
       ],
       "url": "https://www.kisa.or.kr/201/form?postSeq=12075",
       "alternates": [],
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "rss-8738ce3e353a9ed0eabc334e",
@@ -335,7 +335,7 @@
       ],
       "url": "https://www.kisa.or.kr/201/form?postSeq=12074",
       "alternates": [],
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "rss-64c4dce1ee022d71aa5b7990",
@@ -351,7 +351,7 @@
       ],
       "url": "https://www.kisa.or.kr/201/form?postSeq=12073",
       "alternates": [],
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "rss-e5fa19f82c12768b02b4f72f",
@@ -367,7 +367,7 @@
       ],
       "url": "https://www.kisa.or.kr/201/form?postSeq=12072",
       "alternates": [],
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     }
   ]
 }
